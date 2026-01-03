@@ -11,7 +11,9 @@
     "dev": "node --experimental-transform-types --watch-path=./src src/index.ts"
   },
   "dependencies": {
-    "express": "^5.2.1"
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mysql2": "^3.16.0"
   },
   "devDependencies": {
     "@types/express": "^5.0.6"
